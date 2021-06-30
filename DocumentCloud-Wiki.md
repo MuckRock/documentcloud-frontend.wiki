@@ -1,1 +1,0 @@
-This Wiki helps explain how the frontend architecture works. Use the links on the side to explore the documentation.
