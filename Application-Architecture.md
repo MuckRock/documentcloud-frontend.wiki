@@ -15,7 +15,7 @@ There are a few top-level files in this directory, which all play an important r
 
 * `main.js`: the entry-point for the whole application. This file imports the top-level Svelte component (see below), injecting it into the main page
 * `Main.svelte`: the top-level Svelte component. This file uses the router (described later on) to determine what components to display. It also defines several global styles
-* `emit.js`: an event emitter. This file simplifies Svelte's [event dispatch](https://svelte.dev/docs#createEventDispatcher) mechanism, and is widely used in the app code to dispatch events
+* `emit.js`: an event emitter. This file simplifies Svelte's [event dispatch](https://svelte.dev/docs/svelte#createeventdispatcher) mechanism, and is widely used in the app code to dispatch events
 * `routes.js`: this top-level file defines all the routes (URLs) the frontend supports. It also leverages a lazy component loader, which only imports the application code as needed for a particular route. This lazy loading mechanism causes Webpack to break the frontend bundle into smaller JavaScript bundles called chunks that are imported as needed. This keeps the overall frontend from having to load everything at once and makes things more performant.
 
 We'll tour some second-level directories in the `src/` directory now, starting with the more self-contained ones.
@@ -24,7 +24,7 @@ We'll tour some second-level directories in the `src/` directory now, starting w
 
 ### `style`
 
-This directory stores shared Scss styles. Right now, only `variables.scss` is defined, a file which supplies global Scss constants, like colors, sizes, and even some shared style mixins.
+This directory stores shared SCSS and CSS styles. Right now, `variables.scss` is defined, a file which supplies global SCSS constants, like colors, sizes, and even some shared style mixins. A vanilla CSS version, `variables.css` is included. New variables should be added in vanilla CSS and used going forward.
 
 ### `assets`
 
